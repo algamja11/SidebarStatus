@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "sbstatus",
+	"version": "${version}",
+	"name": "Sidebar Status",
+	"description": "Display status effects as a sidebar.",
+	"authors": [
+		"Algamja11"
+	],
+	"contact": {
+	},
+	"icon": "assets/sbstatus/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.gamja.sbstatus.SidebarStatus"
+		]
+	},
+	"mixins": [
+		"sbstatus.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
